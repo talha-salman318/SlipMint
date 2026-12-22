@@ -21,3 +21,7 @@ SlipMint provides a convenient way to create digital slips through a clean and a
 ---
 
 **Website:** https://slipmint318.netlify.app
+
+## Project Preview
+
+![SlipMint Homepage](6.png)
